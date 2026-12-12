@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.files*.b64
+_gen_readme.py
+.venv/

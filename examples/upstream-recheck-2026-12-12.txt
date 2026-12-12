@@ -1,0 +1,32 @@
+# Upstream re-check log
+Date: 2026-12-12 (Asia/Shanghai)
+Method: authenticated gh api + npm registry + Docker Hub tag API (HTTP only)
+
+## Basalt (jesdga95/basalt)
+- latest formal: v0.7.3
+- published_utc: 2026-12-11T01:54:08Z (= 2026-12-11 09:54:08 Asia/Shanghai)
+- commit: fc721dec25adfb0ea7fb1dcbc2bd05c6508599af
+- assets: linux-x64, linux-arm64, windows-x64, windows-arm64
+- companion deep-dive pin remains v0.7.1
+
+## Magnitude (magnitudedev/magnitude)
+- latest formal tag: @magnitudedev/cli@0.3.28
+- published_utc: 2026-12-11T23:56:50Z (= 2026-12-12 07:56:50 Asia/Shanghai)
+- commit: 7b6ee6945995776aa16ea17b6eebad8363e3d0fc
+- npm @magnitudedev/cli latest: 0.0.15
+- docker hub magnitudedev/magnitude:0.3.28
+  - index digest: sha256:89c251aa1289f0d12a1d2d27d349188e426dc0df1d6c5f1d53c7d113a52b7a2b
+  - linux/amd64: sha256:54891ae85eeb5ff7e19bc3536d6a3894a1ce0e32341882dd81b55a450db5c7a3
+  - linux/arm64: sha256:d1e6dcf0f9bbee1c7f282c2a75cd5563d49bba7e51b78f70df3b64ebc10717a5
+- companion deep-dive pin remains 0.3.20
+- no docker pull on author box
+
+## TensorFold (ashhart/TensorFold)
+- engine latest formal: v1.4.2 (published 2026-12-09T22:59:35Z = 2026-12-10 06:59:35 Asia/Shanghai)
+- no Windows prebuilt in v1.4.2 assets
+- WINDOWS.md: -Dsm=120 for RTX 50; README example still shows -Dsm=89
+- Mac app tags exist separately (app-v1.0.2); not used as engine pin
+
+## Strata (Niko1221/Strata)
+- latest formal: v0.2.29 (published 2026-12-08T06:29:11Z = 2026-12-08 14:29:11 Asia/Shanghai)
+- official Chinese: docs/lang/README.zh-CN.md (linked from README.md)
